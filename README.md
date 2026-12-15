@@ -1,8 +1,9 @@
 # FluoroLeaf · Clip-On Chlorophyll Fluorescence Stress Meter
 
-Crops & Water · Plant Bio-Signals & Physiology · Concept
+**Software prototype (TRL 3)** · Two-processor fluorescence logger. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
 
-Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
+Crops & Water · Plant Bio-Signals & Physiology
+
 
 A dark clip records how chlorophyll fluorescence rises after a strong blue light is switched on. A comparison with a reference fluorometer tests whether stressed leaves show a change before visible yellowing.
 
@@ -97,7 +98,7 @@ The first draft measured with a weak LED (about 0.14 mA) and saturated with a 1 
 3. Maxwell K, Johnson GN (2000). Chlorophyll fluorescence—a practical guide. *Journal of Experimental Botany*. https://doi.org/10.1093/jexbot/51.345.659
 
 ## Cite
-Haddad H. (2026). FluoroLeaf v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200727
+Haddad H. (2026). FluoroLeaf v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200727
 
 ## License
 
