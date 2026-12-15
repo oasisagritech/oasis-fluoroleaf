@@ -3,11 +3,10 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'FluoroLeaf: clip-on continuous-excitation chlorophyll fluorescence meter'
-abstract: FluoroLeaf software prototype for two-processor fluorescence logger. A synthetic black blank
-  and a known trace produced a corrected ratio of 0.800. The analyzer withheld ratios on saturation, capture
-  loss and invalid signals. The desktop build runs the actual setup and loop functions with synthetic
-  peripheral responses and a virtual clock. Hardware throughput, analog behavior and board toolchain compatibility
-  remain unverified. Physical calibration and field validation are pending.
+abstract: 'A dark leaf clip with a 450 nm LED, a long-pass filter, a photodiode amplifier and a microcontroller
+  sampling at 100 kS/s to estimate Fv/Fm, with a parts list, starter firmware, an analysis script and
+  a comparison protocol. Concept: nothing has been built or measured.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
