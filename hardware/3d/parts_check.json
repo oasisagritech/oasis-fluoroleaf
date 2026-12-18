@@ -1,0 +1,451 @@
+{
+ "scad": "fluoroleaf.scad",
+ "parts": [
+  {
+   "name": "box-base",
+   "define": {
+    "part": "box-base"
+   },
+   "stl": "stl/box-base.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      61.4,
+      -2.5,
+      30
+     ],
+     "z",
+     2.6
+    ],
+    [
+     [
+      61.4,
+      83.3,
+      30
+     ],
+     "z",
+     2.6
+    ],
+    [
+     [
+      125.3,
+      40.4,
+      30
+     ],
+     "z",
+     2.6
+    ],
+    [
+     [
+      1.2,
+      26.933333333333334,
+      18.4
+     ],
+     "x",
+     12.6
+    ],
+    [
+     [
+      1.2,
+      53.86666666666667,
+      18.4
+     ],
+     "x",
+     12.6
+    ],
+    [
+     [
+      22,
+      44,
+      5
+     ],
+     "z",
+     2.1
+    ],
+    [
+     [
+      56,
+      44,
+      5
+     ],
+     "z",
+     2.1
+    ],
+    [
+     [
+      22,
+      62,
+      5
+     ],
+     "z",
+     2.1
+    ],
+    [
+     [
+      56,
+      62,
+      5
+     ],
+     "z",
+     2.1
+    ],
+    [
+     [
+      70,
+      46,
+      5
+     ],
+     "z",
+     2.1
+    ],
+    [
+     [
+      102,
+      46,
+      5
+     ],
+     "z",
+     2.1
+    ],
+    [
+     [
+      70,
+      63,
+      5
+     ],
+     "z",
+     2.1
+    ],
+    [
+     [
+      102,
+      63,
+      5
+     ],
+     "z",
+     2.1
+    ]
+   ],
+   "open": [
+    [
+     61,
+     40,
+     20
+    ],
+    [
+     50,
+     7.4,
+     5.9
+    ],
+    [
+     50,
+     34.6,
+     5.9
+    ]
+   ],
+   "solid": [
+    [
+     61,
+     40,
+     1.2
+    ],
+    [
+     1.2,
+     10,
+     20
+    ],
+    [
+     121.6,
+     60,
+     20
+    ],
+    [
+     50,
+     6.4,
+     4
+    ],
+    [
+     50,
+     35.8,
+     4
+    ],
+    [
+     24.5,
+     44,
+     5
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ],
+   "min_saving": 0,
+   "why": "2.4 mm-walled enclosure: walls, floor and posts are already the minimum; soft edges and blended ears only"
+  },
+  {
+   "name": "box-lid",
+   "define": {
+    "part": "box-lid"
+   },
+   "stl": "stl/box-lid.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      61.4,
+      -2.5,
+      1.2
+     ],
+     "z",
+     3.4
+    ],
+    [
+     [
+      61.4,
+      83.3,
+      1.2
+     ],
+     "z",
+     3.4
+    ],
+    [
+     [
+      125.3,
+      40.4,
+      1.2
+     ],
+     "z",
+     3.4
+    ]
+   ],
+   "open": [
+    [
+     61,
+     40,
+     4
+    ]
+   ],
+   "solid": [
+    [
+     61,
+     40,
+     1.2
+    ],
+    [
+     3.5,
+     40,
+     3.5
+    ],
+    [
+     2,
+     2,
+     1.2
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ],
+   "min_saving": 0,
+   "why": "2.4 mm lid plate with its locating lip: nothing to remove; soft edges only"
+  },
+  {
+   "name": "optics-head",
+   "define": {
+    "part": "optics-head"
+   },
+   "stl": "stl/optics-head.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      20,
+      18,
+      0.5
+     ],
+     "z",
+     5.5
+    ],
+    [
+     [
+      20,
+      18,
+      20
+     ],
+     "z",
+     9
+    ],
+    [
+     [
+      37.675,
+      18,
+      18.675
+     ],
+     "x",
+     9.9
+    ]
+   ],
+   "open": [
+    [
+     20,
+     18,
+     14
+    ],
+    [
+     40,
+     18,
+     14
+    ],
+    [
+     20,
+     4,
+     3.1
+    ],
+    [
+     45,
+     30,
+     3.1
+    ],
+    [
+     51,
+     18,
+     14
+    ]
+   ],
+   "solid": [
+    [
+     20,
+     10,
+     14
+    ],
+    [
+     20,
+     26,
+     14
+    ],
+    [
+     11.5,
+     18,
+     20
+    ],
+    [
+     35,
+     18,
+     6
+    ],
+    [
+     30,
+     18,
+     28
+    ],
+    [
+     5,
+     18,
+     5
+    ],
+    [
+     45,
+     5,
+     5
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ]
+  },
+  {
+   "name": "shutter",
+   "define": {
+    "part": "shutter"
+   },
+   "stl": "stl/shutter.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      47,
+      15.7,
+      0.7
+     ],
+     "z",
+     6.5
+    ]
+   ],
+   "open": [],
+   "solid": [
+    [
+     20,
+     15.7,
+     0.7
+    ],
+    [
+     61.5,
+     15.7,
+     5
+    ],
+    [
+     5,
+     5,
+     0.7
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ],
+   "min_saving": 0,
+   "why": "1.4 mm light shutter: the blade must stay solid to block light; rounded corners only"
+  },
+  {
+   "name": "leaf-plate",
+   "define": {
+    "part": "leaf-plate"
+   },
+   "stl": "stl/leaf-plate.stl",
+   "print_axis": "z",
+   "holes": [],
+   "open": [
+    [
+     20,
+     18,
+     3.5
+    ],
+    [
+     27,
+     18,
+     3.5
+    ]
+   ],
+   "solid": [
+    [
+     20,
+     18,
+     1.5
+    ],
+    [
+     45,
+     30,
+     2
+    ],
+    [
+     3,
+     3,
+     2
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ],
+   "min_saving": 0,
+   "why": "leaf backing plate: windows or top pockets would let ambient light reach the leaf; soft edges only"
+  }
+ ]
+}

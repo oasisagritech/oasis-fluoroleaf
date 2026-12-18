@@ -1,0 +1,52 @@
+{
+  "box-base": {
+    "volume": 60664.7,
+    "bed_area": 10067.3,
+    "overhang": 201.1,
+    "size": [
+      129.8,
+      94.8,
+      34.4
+    ]
+  },
+  "box-lid": {
+    "volume": 25880.5,
+    "bed_area": 10041.0,
+    "overhang": 0.0,
+    "size": [
+      129.8,
+      94.8,
+      5.35
+    ]
+  },
+  "optics-head": {
+    "volume": 47797.2,
+    "bed_area": 1805.2,
+    "overhang": 1872.7,
+    "size": [
+      52.0,
+      36.0,
+      30.0
+    ]
+  },
+  "shutter": {
+    "volume": 3156.5,
+    "bed_area": 1945.1,
+    "overhang": 0.0,
+    "size": [
+      63.0,
+      31.4,
+      6.0
+    ]
+  },
+  "leaf-plate": {
+    "volume": 7191.9,
+    "bed_area": 1858.1,
+    "overhang": 0.0,
+    "size": [
+      52.0,
+      36.0,
+      4.0
+    ]
+  }
+}
