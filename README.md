@@ -98,6 +98,10 @@ The first draft measured with a weak LED (about 0.14 mA) and saturated with a 1 
 2. Kalaji HM, Schansker G, Ladle RJ, Goltsev V, Bosa K, Allakhverdiev SI, Brestic M, Bussotti F, Calatayud A, Dąbrowski P, Elsheery NI, Ferroni L, Guidi L, Hogewoning SW, Jajoo A, Misra AN, Nebauer SG, Pancaldi S, Penella C, Poli D, Pollastrini M, Romanowska-Duda ZB, Rutkowska B, Serôdio J, Suresh K, Szulc W, Tambussi E, Yanniccari M, Zivcak M (2014). Frequently asked questions about in vivo chlorophyll fluorescence: practical issues. *Photosynthesis Research*. https://doi.org/10.1007/s11120-014-0024-6
 3. Maxwell K, Johnson GN (2000). Chlorophyll fluorescence—a practical guide. *Journal of Experimental Botany*. https://doi.org/10.1093/jexbot/51.345.659
 
+## Virtual board
+
+The Pico program also runs, compiled and unchanged, on a [virtual Pico](sim/board) with a modelled leaf under the LED. It returns the leaf's own curve, and it refuses an empty clip and an overloaded amplifier. In the model the light comes on about 8 µs after the previous sample, so each point is about 8 µs later than its label; check this on the bench before reading Fo from a fast leaf.
+
 ## Cite
 Haddad H. (2026). FluoroLeaf v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200727
 
