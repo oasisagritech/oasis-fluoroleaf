@@ -51,12 +51,12 @@ module shutter() {
 module rr2(x0, y0, x1, y1, r) { hull() for (x = [x0 + r, x1 - r], y = [y0 + r, y1 - r]) translate([x, y]) circle(r = r); }
 module leaf_plate() { difference() { rbox_soft(52, 36, 4, 4, top=0.8); translate([20, 18, 2.8]) cylinder(d=16, h=3); } }
 
-if (part == "box-base") logger_base();
-if (part == "box-lid") logger_lid();
-if (part == "optics-head") optics_head();
-if (part == "shutter") shutter();
-if (part == "leaf-plate") leaf_plate();
-if (part == "all") {
+mat_scale() if (part == "box-base") logger_base();
+mat_scale() if (part == "box-lid") logger_lid();
+mat_scale() if (part == "optics-head") optics_head();
+mat_scale() if (part == "shutter") shutter();
+mat_scale() if (part == "leaf-plate") leaf_plate();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) logger_base();
   translate([0, 95, 0]) logger_lid();
   translate([140, 0, 0]) optics_head();
