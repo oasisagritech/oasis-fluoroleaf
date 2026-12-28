@@ -1,0 +1,79 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "FluoroLeaf"
+repo = "https://github.com/oasisagritech/oasis-fluoroleaf"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.25200727"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A dark clip lights a leaf with a strong blue LED and records how chlorophyll fluorescence rises in the first second. A reference fluorometer tests whether stress shows before yellowing. Concept; nothing built yet. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.25200727"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "BOM.csv"
+manufacturing-instructions = "hardware/wiring.md"
+source = ["hardware/3d/fluoroleaf.scad", "hardware/3d/oasis_lib.scad"]
+
+[[image]]
+location = "hardware/3d/preview.png"
+depicts = "Preview of the FluoroLeaf design"
+
+[[part]]
+name = "box base"
+tsdc = "3DP"
+export = ["hardware/3d/stl/box-base.stl"]
+[part.outer-dimensions]
+width = 129.8
+depth = 94.8
+height = 34.4
+
+[[part]]
+name = "box lid"
+tsdc = "3DP"
+export = ["hardware/3d/stl/box-lid.stl"]
+[part.outer-dimensions]
+width = 129.8
+depth = 94.8
+height = 5.3
+
+[[part]]
+name = "leaf plate"
+tsdc = "3DP"
+export = ["hardware/3d/stl/leaf-plate.stl"]
+[part.outer-dimensions]
+width = 52.0
+depth = 36.0
+height = 4.0
+
+[[part]]
+name = "optics head"
+tsdc = "3DP"
+export = ["hardware/3d/stl/optics-head.stl"]
+[part.outer-dimensions]
+width = 52.0
+depth = 36.0
+height = 30.0
+
+[[part]]
+name = "shutter"
+tsdc = "3DP"
+export = ["hardware/3d/stl/shutter.stl"]
+[part.outer-dimensions]
+width = 63.0
+depth = 31.4
+height = 6.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.25200727"
+installation-guide = "README.md"
