@@ -103,7 +103,7 @@ The first draft measured with a weak LED (about 0.14 mA) and saturated with a 1 
 The Pico program also runs, compiled and unchanged, on a [virtual Pico](sim/board) with a modelled leaf under the LED. It returns the leaf's own curve, and it refuses an empty clip and an overloaded amplifier. In the model the light comes on about 8 µs after the previous sample, so each point is about 8 µs later than its label; check this on the bench before reading Fo from a fast leaf.
 
 ## Cite
-Haddad H. (2026). FluoroLeaf v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200727
+Haddad H. (2026). FluoroLeaf v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200727
 
 ## Use of AI
 

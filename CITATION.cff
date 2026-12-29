@@ -5,14 +5,14 @@ type: software
 title: 'FluoroLeaf: clip-on continuous-excitation chlorophyll fluorescence meter'
 abstract: 'A dark leaf clip with a 450 nm LED, a long-pass filter, a photodiode amplifier and a microcontroller
   sampling at 100 kS/s to estimate Fv/Fm, with a parts list, starter firmware, an analysis script and
-  a comparison protocol. Concept: nothing has been built or measured.
-  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
+  a comparison protocol. Concept: nothing has been built or measured. Version 0.2.0 adds published software
+  checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.2.0
+version: 0.3.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-fluoroleaf
 url: https://oasisagritech.org/products/fluoroleaf/
